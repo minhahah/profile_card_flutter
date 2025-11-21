@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:profile_card_flutter/home.dart';
+
 import 'package:profile_card_flutter/profile.dart';
-import 'package:profile_card_flutter/sample.dart';
+
 
 void main() {
   runApp(const MyApp());
